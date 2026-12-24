@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Servicios profesionales de ciberseguridad: evaluación de seguridad, hardening, IAM, protección de endpoints, seguridad cloud y respuesta a incidentes.">
+  <meta name="theme-color" content="#071426">
+  <title>Celina Catalano | Cybersecurity</title>
+  <style>
+    :root{--bg:#071426;--panel:#0d2038;--panel2:#102944;--text:#eef6ff;--muted:#a9bdd2;--cyan:#4de1e8;--blue:#438dff;--line:rgba(160,195,225,.17);--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    .topbar{position:sticky;top:0;z-index:10;background:rgba(7,20,38,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.04em}
+    .brand-mark{width:38px;height:38px;border:1px solid rgba(77,225,232,.5);border-radius:12px;display:grid;place-items:center;color:var(--cyan);font-size:20px;background:linear-gradient(145deg,rgba(77,225,232,.16),rgba(67,141,255,.08))}
+    .brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.2em;font-weight:600}
+    .navlinks{display:flex;gap:25px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--cyan)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:10px;font-weight:750;font-size:14px;background:linear-gradient(100deg,var(--cyan),#79baff);color:#061426;border:0;transition:transform .2s,filter .2s;cursor:pointer}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}
+    .hero{position:relative;overflow:hidden;padding:104px 0 92px;background:radial-gradient(ellipse at 82% 35%,rgba(36,127,190,.23),transparent 42%),radial-gradient(ellipse at 15% 90%,rgba(29,198,205,.1),transparent 35%)}
+    .hero:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;background-image:linear-gradient(rgba(115,170,210,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(115,170,210,.12) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to right,transparent,black)}
+    .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+    .eyebrow{color:var(--cyan);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:800}.hero h1{font-size:clamp(42px,6vw,70px);line-height:1.04;letter-spacing:-.045em;margin:18px 0 22px;max-width:760px}.gradient{background:linear-gradient(90deg,var(--cyan),#8dbdff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{color:var(--muted);font-size:18px;max-width:650px;margin:0 0 30px}.actions{display:flex;gap:13px;flex-wrap:wrap}
+    .visual{min-height:360px;display:grid;place-items:center;position:relative}.orb{width:min(330px,75vw);aspect-ratio:1;border-radius:50%;border:1px solid rgba(77,225,232,.25);display:grid;place-items:center;box-shadow:0 0 90px rgba(47,173,210,.13),inset 0 0 65px rgba(47,173,210,.08);position:relative}
+    .orb:before,.orb:after{content:"";position:absolute;border:1px solid rgba(77,225,232,.22);border-radius:50%;inset:22px}.orb:after{inset:48px;border-style:dashed;animation:spin 32s linear infinite}
+    .shield{width:125px;height:145px;display:grid;place-items:center;clip-path:polygon(50% 0,91% 16%,87% 65%,50% 100%,13% 65%,9% 16%);background:linear-gradient(145deg,rgba(77,225,232,.25),rgba(67,141,255,.12));border:1px solid var(--cyan);color:var(--cyan);font-size:62px;text-shadow:0 0 24px rgba(77,225,232,.5)}
+    .float{position:absolute;background:rgba(13,32,56,.9);border:1px solid var(--line);border-radius:12px;padding:12px 15px;color:var(--muted);font-size:12px;box-shadow:0 15px 40px #020a14}.float b{display:block;color:var(--text);font-size:13px}.f1{top:15%;left:-2%}.f2{right:-3%;bottom:18%}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    section{padding:82px 0}.section-head{max-width:720px;margin-bottom:38px}.section-head h2{font-size:clamp(30px,4vw,43px);line-height:1.12;letter-spacing:-.03em;margin:10px 0 14px}.section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(155deg,rgba(16,41,68,.92),rgba(10,27,48,.92));border:1px solid var(--line);border-radius:16px;padding:25px;min-height:225px;transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-4px);border-color:rgba(77,225,232,.48)}
+    .ico{width:43px;height:43px;border-radius:12px;background:rgba(77,225,232,.1);color:var(--cyan);display:grid;place-items:center;font-size:21px;margin-bottom:18px}.card h3{font-size:18px;margin:0 0 9px}.card p{color:var(--muted);font-size:14px;margin:0}
+    .band{background:linear-gradient(110deg,rgba(18,57,83,.72),rgba(12,32,55,.72));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.two h2{font-size:clamp(30px,4vw,42px);line-height:1.15;margin:10px 0 16px}.two p{color:var(--muted)}.ticks{display:grid;gap:13px;margin-top:24px}.tick{display:flex;gap:12px;color:#dceafa}.tick span{color:var(--cyan);font-weight:900}
+    .steps{display:grid;gap:14px}.step{display:flex;gap:16px;padding:17px;background:rgba(7,20,38,.55);border:1px solid var(--line);border-radius:13px}.num{width:34px;height:34px;flex:0 0 34px;border-radius:10px;background:rgba(77,225,232,.12);color:var(--cyan);display:grid;place-items:center;font-weight:800}.step b{display:block}.step small{color:var(--muted)}
+    .contact{background:radial-gradient(ellipse at 50% 100%,rgba(28,134,173,.18),transparent 60%)}.contact-box{border:1px solid rgba(77,225,232,.24);border-radius:22px;padding:clamp(25px,5vw,52px);background:linear-gradient(135deg,rgba(16,41,68,.94),rgba(8,25,45,.94));display:grid;grid-template-columns:1fr 1fr;gap:40px}
+    .contact-box h2{font-size:clamp(30px,4vw,42px);line-height:1.12;margin:10px 0}.contact-box p{color:var(--muted)}form{display:grid;gap:12px}input,textarea,select{width:100%;padding:13px 14px;border-radius:9px;border:1px solid var(--line);background:#07182b;color:var(--text);font:inherit}input::placeholder,textarea::placeholder{color:#7890a8}textarea{min-height:110px;resize:vertical}.note{font-size:12px;color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:27px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:850px){.hero-grid,.two,.contact-box{grid-template-columns:1fr}.visual{min-height:300px}.cards{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,var(--max))}.hero{padding:75px 0 55px}.hero h1{font-size:43px}.cards{grid-template-columns:1fr}section{padding:62px 0}.visual{min-height:260px}.orb{width:250px}.float{font-size:11px}.f1{left:0}.f2{right:0}}
+  </style>
+</head>
+<body>
+  <header class="topbar"><div class="wrap"><nav>
+    <a class="brand" href="#inicio"><span class="brand-mark">⌁</span><span>CELINA CATALANO<small>CYBERSECURITY · CONSULTORÍA & PROTECCIÓN DIGITAL</small></span></a>
+    <div class="navlinks"><a href="#servicios">Servicios</a><a href="#metodo">Metodología</a><a href="#contacto">Contacto</a></div>
+    <a class="btn" href="#contacto">Solicitar consulta</a>
+  </nav></div></header>
+  <main>
+    <section class="hero" id="inicio"><div class="wrap hero-grid">
+      <div><div class="eyebrow">Seguridad digital · Confianza · Continuidad</div>
+        <h1>Protegé tu negocio en un <span class="gradient">mundo conectado.</span></h1>
+        <p>Servicios de ciberseguridad para identificar riesgos, fortalecer tu infraestructura y responder mejor ante incidentes. Seguridad práctica, clara y alineada con las necesidades de tu organización.</p>
+        <div class="actions"><a class="btn" href="#contacto">Hablemos de seguridad&nbsp; →</a><a class="btn secondary" href="#servicios">Conocer servicios</a></div>
+      </div>
+      <div class="visual"><div class="orb"><div class="shield">⬡</div></div><div class="float f1"><b>Prevención</b>Reducí la superficie de ataque</div><div class="float f2"><b>Protección</b>Controles y buenas prácticas</div></div>
+    </div></section>
+    <section id="servicios"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Qué hacemos</div><h2>Servicios para fortalecer tu seguridad</h2><p>Un enfoque integral que combina evaluación, prevención, protección y acompañamiento técnico.</p></div>
+      <div class="cards">
+        <article class="card"><div class="ico">⌕</div><h3>Security Assessment</h3><p>Revisión de configuraciones y controles para detectar debilidades, priorizar riesgos y definir un plan de mejora. Siempre con autorización y alcance acordado.</p></article>
+        <article class="card"><div class="ico">▣</div><h3>Hardening</h3><p>Fortalecimiento de servidores Windows y Linux, reducción de servicios expuestos y aplicación de configuraciones seguras.</p></article>
+        <article class="card"><div class="ico">♙</div><h3>IAM</h3><p>Gestión de identidades y accesos, revisión de permisos, mínimo privilegio y prácticas de administración de cuentas.</p></article>
+        <article class="card"><div class="ico">◈</div><h3>Endpoint Security</h3><p>Revisión de protección de endpoints, antivirus y capacidades EDR para mejorar visibilidad y respuesta.</p></article>
+        <article class="card"><div class="ico">☁</div><h3>Cloud Security</h3><p>Revisión de seguridad en entornos AWS y Azure: identidades, permisos, configuraciones y buenas prácticas.</p></article>
+        <article class="card"><div class="ico">⌁</div><h3>Incident Management</h3><p>Soporte en diagnóstico, análisis inicial, coordinación técnica, documentación y seguimiento de incidentes.</p></article>
+        <article class="card"><div class="ico">◉</div><h3>Security Monitoring</h3><p>Análisis de eventos y alertas, revisión de registros y acompañamiento para mejorar el monitoreo de seguridad.</p></article>
+        <article class="card"><div class="ico">⛨</div><h3>Asesoramiento técnico</h3><p>Recomendaciones accionables, documentación y acompañamiento para mejorar procesos y controles de seguridad.</p></article>
+        <article class="card"><div class="ico">↗</div><h3>Plan de mejora</h3><p>Priorización de hallazgos según impacto y esfuerzo, con próximos pasos claros y seguimiento de avances.</p></article>
+      </div>
+    </div></section>
+    <section class="band" id="metodo"><div class="wrap two">
+      <div><div class="eyebrow">Cómo trabajamos</div><h2>Seguridad con criterio técnico y objetivos claros.</h2><p>Cada organización tiene distintos riesgos, recursos y prioridades. Por eso, el trabajo comienza entendiendo el contexto y acordando un alcance realista.</p>
+        <div class="ticks"><div class="tick"><span>✓</span> Alcance y objetivos definidos antes de comenzar.</div><div class="tick"><span>✓</span> Hallazgos explicados en lenguaje claro.</div><div class="tick"><span>✓</span> Recomendaciones priorizadas y documentadas.</div><div class="tick"><span>✓</span> Respeto por la confidencialidad y las autorizaciones.</div></div>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="num">01</div><div><b>Relevamiento</b><small>Conocemos tu entorno, necesidades y prioridades.</small></div></div>
+        <div class="step"><div class="num">02</div><div><b>Evaluación</b><small>Analizamos el alcance acordado y los controles existentes.</small></div></div>
+        <div class="step"><div class="num">03</div><div><b>Plan de acción</b><small>Presentamos riesgos, prioridades y recomendaciones.</small></div></div>
+        <div class="step"><div class="num">04</div><div><b>Acompañamiento</b><small>Apoyamos la implementación y el seguimiento de mejoras.</small></div></div>
+      </div>
+    </div></section>
+    <section class="contact" id="contacto"><div class="wrap"><div class="contact-box">
+      <div><div class="eyebrow">Contacto</div><h2>Hablemos sobre la seguridad de tu organización.</h2><p>Contanos brevemente qué necesitás proteger o qué desafío técnico estás enfrentando. Coordinaremos una primera conversación para entender el alcance.</p><p><strong>Atención:</strong> empresas, emprendimientos y profesionales.</p><p class="note">No incluyas contraseñas, datos sensibles ni información confidencial en este formulario.</p></div>
+      <form id="contactForm">
+        <input id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name" required>
+        <input id="email" name="email" type="email" placeholder="Tu email" autocomplete="email" required>
+        <select id="servicio" name="servicio"><option value="">Servicio de interés (opcional)</option><option>Security Assessment</option><option>Hardening</option><option>IAM</option><option>Endpoint Security</option><option>Cloud Security</option><option>Incident Management</option><option>Security Monitoring</option><option>Otro / Consulta general</option></select>
+        <textarea id="mensaje" name="mensaje" placeholder="¿Cómo podemos ayudarte?" required></textarea>
+        <button class="btn" type="submit">Preparar consulta por email →</button>
+        <div class="note">El botón abrirá tu aplicación de correo. No se almacenan datos en esta página.</div>
+      </form>
+    </div></div></section>
+  </main>
+  <footer><div class="wrap foot"><span>© <span id="year"></span> Celina Catalano · Consultoría y protección digital</span><span>Seguridad responsable. Tecnología con propósito.</span></div></footer>
+  <script>
+    const CONTACT_EMAIL = "catalanocarbonellcelinaines@gmail.com";
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("contactForm").addEventListener("submit", function(e){
+      e.preventDefault();
+      const nombre = document.getElementById("nombre").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const servicio = document.getElementById("servicio").value || "Consulta general";
+      const mensaje = document.getElementById("mensaje").value.trim();
+      const subject = encodeURIComponent("Consulta de ciberseguridad - " + servicio);
+      const body = encodeURIComponent("Nombre: " + nombre + "\nEmail: " + email + "\nServicio: " + servicio + "\n\nConsulta:\n" + mensaje);
+      window.location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + subject + "&body=" + body;
+    });
+  </script>
+</body>
+</html>
